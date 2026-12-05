@@ -13,6 +13,7 @@ import {
 } from 'react-native';
 import AsyncStorage from '@react-native-async-storage/async-storage';
 
+//An nagtatakda san ngaran na gagamiton sa pag-save san mga notes sa device.
 const STORAGE_KEY = '@persistent_notes';
 
 export default function App() {
