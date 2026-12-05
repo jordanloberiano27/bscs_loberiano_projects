@@ -29,7 +29,7 @@ export default function App() {
   if (loading) {
     return (
       <View style={styles.centered}>
-        <ActivityIndicator size="large" />
+        <ActivityIndicator size="large" color="#111827" />
         <Text style={styles.status}>Loading posts...</Text>
       </View>
     );
@@ -63,43 +63,54 @@ export default function App() {
 const styles = StyleSheet.create({
   container: {
     flex: 1,
-    padding: 20,
-    paddingTop: 56,
-    backgroundColor: '#fff',
+    paddingHorizontal: 24,
+    paddingTop: 52,
+    backgroundColor: '#F7F7F5',
   },
   centered: {
     flex: 1,
     alignItems: 'center',
     justifyContent: 'center',
     padding: 20,
+    backgroundColor: '#F7F7F5',
   },
   heading: {
-    marginBottom: 12,
-    fontSize: 24,
+    marginBottom: 20,
+    color: '#111827',
+    fontSize: 28,
     fontWeight: '700',
+    letterSpacing: -0.5,
   },
   status: {
     marginTop: 12,
+    color: '#6B7280',
     fontSize: 16,
   },
   error: {
-    color: '#b00020',
+    color: '#B42318',
     fontSize: 16,
+    textAlign: 'center',
   },
   post: {
-    paddingVertical: 14,
+    marginBottom: 12,
+    paddingHorizontal: 16,
+    paddingVertical: 16,
+    borderRadius: 12,
     borderBottomWidth: StyleSheet.hairlineWidth,
-    borderBottomColor: '#ccc',
+    borderBottomColor: '#E5E7EB',
+    backgroundColor: '#FFFFFF',
   },
   title: {
     marginBottom: 6,
-    fontSize: 17,
+    color: '#111827',
+    fontSize: 16,
     fontWeight: '600',
+    lineHeight: 22,
     textTransform: 'capitalize',
   },
   body: {
-    color: '#444',
-    fontSize: 15,
-    lineHeight: 21,
+    color: '#6B7280',
+    fontSize: 14,
+    lineHeight: 20,
   },
 });
