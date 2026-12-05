@@ -121,7 +121,7 @@ export default function App() {
 
   return (
     <SafeAreaView style={styles.safeArea}>
-      <StatusBar barStyle="dark-content" backgroundColor="#f7f7f5" />
+      <StatusBar barStyle="dark-content" backgroundColor="#f4efe8" />
       <View style={styles.container}>
         <Text style={styles.eyebrow}>YOUR SPACE</Text>
         <Text style={styles.title}>Notes</Text>
@@ -134,7 +134,7 @@ export default function App() {
             accessibilityLabel="Note text"
             style={styles.input}
             placeholder="Write a note..."
-            placeholderTextColor="#8b8b85"
+            placeholderTextColor="#9b9287"
             value={text}
             onChangeText={setText}
             multiline
@@ -181,7 +181,7 @@ export default function App() {
         {isLoading ? (
           <ActivityIndicator
             accessibilityLabel="Loading notes"
-            color="#242422"
+            color="#49372e"
             style={styles.loader}
           />
         ) : (
